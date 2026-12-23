@@ -1,0 +1,13 @@
+SEO_Info.txt - Roman Pay, Prices, Coins and Measures (index.html)
+Last_Updated: 15/12/2026 16:59
+
+Page title: Roman Pay, Prices, Coins and Measures - what Romans earned and what things cost
+Meta description: Search 3,785 entries on Roman pay, rations, prices, coins, weights and measures: what a legionary, a centurion or a baker earned, what wheat, wine or a donkey cost, and what each coin and measure was worth.
+Heading (h1): Roman Pay, Prices, Coins and Measures
+Squarespace page address: not created yet (suggested: https://www.winchesterrtt.com/roman-pay-and-prices)
+Squarespace browser title: Roman Pay, Prices, Coins and Measures - what Romans earned and what things cost — Winchester Rogue Traders
+GitHub repository: not created yet (suggested name: Roman_Pay_and_Prices)
+Keywords: Roman army pay, legionary pay, centurion salary, Roman prices, Edict on Maximum Prices, Diocletian, denarius, sestertius, Roman coins, Roman weights and measures, modius, annona, papyri prices, cost of living in ancient Rome
+
+Embed code for Squarespace (Code block; works once the repository exists under the suggested name):
+<iframe src="https://winchesterrtt-sudo.github.io/Roman_Pay_and_Prices/" title="Roman Pay, Prices, Coins and Measures" width="100%" height="900" style="border:0;display:block" loading="lazy"></iframe>

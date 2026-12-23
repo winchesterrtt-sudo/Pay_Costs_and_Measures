@@ -1,0 +1,35 @@
+Roman Pay, Prices, Coins and Measures - searchable list
+Copyright (c) 2026 Mark Vickery
+
+This dataset (the data/ folder and the accompanying text files) is licensed
+under the Creative Commons Attribution-ShareAlike 4.0 International licence
+(CC BY-SA 4.0). https://creativecommons.org/licenses/by-sa/4.0/
+
+You may share and adapt it, including commercially, provided you give
+appropriate credit, indicate if changes were made, and distribute your
+contributions under the same licence.
+
+CHANGES MADE
+The entries were selected, merged, worked out and annotated by Mark Vickery
+from the sources below and changed from the originals.
+
+SOURCES AND THEIR LICENCES
+- Ancient authors and modern works, as named in each entry. They are used for
+  facts only; no text is reproduced. They include the translation of
+  Diocletian's Edict on Maximum Prices by A. Kropff (2016), M. Dalka (2002),
+  M. A. Speidel's Roman army pay scales and H.-G. Pflaum's procurators' grades.
+- Papyri: Papyri.info (Duke Databank of Documentary Papyri and HGV), CC BY 3.0,
+  https://papyri.info/ .
+- Inscriptions: EDCS through Latin Inscriptions in Space and Time (LIST) v1.2,
+  CC BY 4.0.
+- Roman Inscriptions of Britain, CC BY 4.0; I.Sicily, CC BY 4.0.
+- Inscriptions of Aphrodisias 2007, CC BY 2.5, http://insaph.kcl.ac.uk/ .
+- Inscriptions of Roman Tripolitania 2021, CC BY-NC-SA 4.0.
+- Inscriptions of the Northern Black Sea, CC BY 2.0 UK.
+- Greek inscriptions: GIST dataset v1.1.
+- Lewis and Short, and Liddell, Scott and Jones: Perseus Digital Library, CC BY-SA.
+- Coins, weights and measures: Wikipedia (Roman currency; Ancient drachma;
+  Ancient Roman, Greek and Egyptian units of measurement), CC BY-SA 4.0,
+  https://en.wikipedia.org/ .
+- What each office was: the list Roman Offices, Ranks and Priesthoods (Mark
+  Vickery), CC BY-SA 4.0. See its LICENSE for the full credits.
