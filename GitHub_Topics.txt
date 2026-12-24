@@ -1,0 +1,29 @@
+GitHub_Topics.txt - Roman Pay, Prices, Coins and Measures
+Last_Updated: 23/12/2026 12:45
+
+Paste the line below into the Topics box on the repository's About cog (not the SEO keywords: those are for Squarespace).
+GitHub allows at most 20 topics per repository. Each must be lowercase, with hyphens instead of spaces, and no longer than 50 characters.
+
+roman-pay roman-prices roman-economy roman-coins roman-army roman-history ancient-rome roman-empire ancient-greece roman-egypt weights-and-measures price-history economic-history numismatics papyri searchable-database open-data cc-by-sa digital-humanities javascript
+
+One per line (if the box takes only one at a time):
+roman-pay
+roman-prices
+roman-economy
+roman-coins
+roman-army
+roman-history
+ancient-rome
+roman-empire
+ancient-greece
+roman-egypt
+weights-and-measures
+price-history
+economic-history
+numismatics
+papyri
+searchable-database
+open-data
+cc-by-sa
+digital-humanities
+javascript
