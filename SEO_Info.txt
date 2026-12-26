@@ -5,21 +5,21 @@ Page title: Roman Pay, Prices, Coins and Measures - what Romans earned and what 
 Heading (h1): Roman Pay, Prices, Coins and Measures
 
 Squarespace SEO title (56 characters): Roman Pay and Prices: What Romans Earned and Things Cost
-Squarespace SEO description (154 characters): What did a Roman soldier, baker or teacher earn, and what did wheat, wine or a donkey cost? Search 3,902 entries on Roman pay, prices, coins and measures.
+Squarespace SEO description (154 characters): What did a Roman soldier, baker or teacher earn, and what did wheat, wine or a donkey cost? Search 4,007 entries on Roman pay, prices, coins and measures.
 Squarespace page name in the menu: Roman Pay and Prices
 Squarespace page address: https://www.winchesterrtt.com/roman-pay-and-prices
 
 Social sharing title: What did Romans earn, and what did things cost?
-Social sharing text: A legionary's pay, a baker's daily wage, the price of wheat, wine or a donkey: search 3,902 entries on pay, rations, prices, coins, weights and measures in the Roman, Greek and Egyptian world. Includes the price limits of Diocletian's edict of AD 301 and dated prices from the papyri of Roman Egypt, each with its source.
+Social sharing text: A legionary's pay, a baker's daily wage, the price of wheat, wine or a donkey: search 4,007 entries on pay, rations, prices, coins, weights and measures in the Roman, Greek and Egyptian world. Includes the price limits of Diocletian's edict of AD 301 and dated prices from the papyri of Roman Egypt, each with its source.
 
 Keywords: Roman pay, Roman prices, Roman army pay, legionary pay, centurion pay, Roman soldier salary, Roman wages, how much did Romans earn, how much did things cost in ancient Rome, cost of living in ancient Rome, Edict on Maximum Prices, Diocletian price edict, denarius, sestertius, aureus, solidus, Roman coins, value of a denarius, Roman money, Roman weights and measures, modius, amphora, Roman pound, Greek coins, drachma, annona, Roman rations, price of wheat in Rome, price of a slave in Rome, papyri prices, Roman Egypt
 
 GitHub repository: Pay_Costs_and_Measures (https://github.com/winchesterrtt-sudo/Pay_Costs_and_Measures)
-GitHub description (172 characters): Search what Romans earned and what things cost: 3,902 entries on Roman, Greek and Egyptian pay, rations, prices, coins, weights and measures, each with its date and source.
+GitHub description (172 characters): Search what Romans earned and what things cost: 4,007 entries on Roman, Greek and Egyptian pay, rations, prices, coins, weights and measures, each with its date and source.
 GitHub topics: see GitHub_Topics.txt
 GitHub Pages address (the embed must use this github.io address, not the github.com one): https://winchesterrtt-sudo.github.io/Pay_Costs_and_Measures/
 
 Embed code for Squarespace (Code block):
 <iframe src="https://winchesterrtt-sudo.github.io/Pay_Costs_and_Measures/" title="Roman Pay, Prices, Coins and Measures" width="100%" height="900" style="border:0;display:block" loading="lazy"></iframe>
 
-Note: 3,902 entries is the count of 24/12/2026 (pay 1,397, rations 49, prices 2,023, coins 118, measures 268). Change it here and in index.html, Page_Blurb.txt, README.md and readme.txt when the data is rebuilt.
+Note: 4,007 entries is the count of 26/12/2026 (pay 1,444, rations 49, prices 2,109, coins 119, measures 286). Change it here and in index.html, Page_Blurb.txt, README.md and readme.txt when the data is rebuilt.

@@ -1,6 +1,6 @@
 # Roman Pay, Prices, Coins and Measures
 
-What Romans, Greeks and Egyptians were paid, what they were given to eat, and what things cost: 3,902 entries on pay, rations, prices, coins, and weights and measures, from about 2700 BC to the 7th century AD. It covers 501 offices and army ranks, with what each paid or that it was unpaid, the wages of working people, the price limits of Diocletian's edict of AD 301, dated prices from papyri of Roman Egypt, and the value and size of ancient coins and measures. Click a row for the evidence and the source. By Mark Vickery. It is a companion to *Roman Offices, Ranks and Priesthoods* and *People of the Roman World*.
+What Romans, Greeks and Egyptians were paid, what they were given to eat, and what things cost: 4,007 entries on pay, rations, prices, coins, and weights and measures, from about 2700 BC to the 7th century AD. It covers 501 offices and army ranks, with what each paid or that it was unpaid, the wages of working people, the price limits of Diocletian's edict of AD 301, dated prices from papyri of Roman Egypt, and the value and size of ancient coins and measures. Click a row for the evidence and the source. By Mark Vickery. It is a companion to *Roman Offices, Ranks and Priesthoods* and *People of the Roman World*.
 
 ## How the site works
 
