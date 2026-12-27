@@ -1,4 +1,4 @@
-/* Roman Pay, Prices, Coins and Measures: search page. Reads data/pay.json (built by scripts/build_site_data.py). */
+/* Roman Pay, Prices, Coins and Measures: search page. Reads data/pay.json. */
 (() => {
   const $ = id => document.getElementById(id), PAGE = 100;
   const FIELDS = ['q', 'sec', 'cat', 'cul', 'per', 'place', 'text', 'basis', 'year', 'sort'];

@@ -1,7 +1,7 @@
 ROMAN PAY, PRICES, COINS AND MEASURES
 =====================================
 
-What Romans, Greeks and Egyptians were paid, what they were given to eat, and what things cost: 4,007 entries on pay, rations, prices, coins, and weights and measures, from about 2700 BC to the 7th century AD. It covers 501 offices and army ranks, with what each paid or that it was unpaid, the wages of working people, the price limits of Diocletian's edict of AD 301, dated prices from papyri of Roman Egypt, and the value and size of ancient coins and measures. Click a row for the evidence and the source.
+What Romans, Greeks and Egyptians were paid, what they were given to eat, and what things cost: 4,056 entries on pay, rations, prices, coins, and weights and measures, from about 2700 BC to the 7th century AD. It covers 501 offices and army ranks, with what each paid or that it was unpaid, the wages of working people, the price limits of Diocletian's edict of AD 301, dated prices from papyri of Roman Egypt, and the value and size of ancient coins and measures. Click a row for the evidence and the source.
 
 HOW TO SEARCH
 1. Type a word in the first box: an office or job ("centurion", "baker"), a thing for sale ("wheat", "donkey"), a coin ("denarius") or a measure ("modius"). English and Latin names both work for most offices.
@@ -10,7 +10,7 @@ HOW TO SEARCH
 4. Type a year in "In use in" (for example 150 BC or AD 301) to see only entries that cover that year.
 5. Use "How sure" to choose entries that an ancient source gives (Attested), that are worked out from one, that are modern estimates, or that are the legal maximum of AD 301.
 6. The "In sesterces" column turns prices and pay into one coin, the Roman sesterce, so that they can be compared. "About" marks a rough figure, and a dash means that there is no safe rate. Open the row to see how it was worked out. For AD 301 and later, the opened row also shows what the sum was worth in 1st-century money.
-7. Press Search. Pressing Search with every box empty lists all 4,007 entries. Each heading gives the kind of thing first and then its name, for example Paints: Yellow earth. The notes say where it came from, whose it was or what it was for. Click a row to open the full entry, and click it again to close it.
+7. Press Search. Pressing Search with every box empty lists all 4,056 entries. Each heading gives the kind of thing first and then its name, for example Paints: Yellow earth. The notes say where it came from, whose it was or what it was for. Click a row to open the full entry, and click it again to close it.
 8. Use Sort by to order the list by name, by kind and then name, or by year, and Clear to start again. The page address changes as you search, so you can copy it to share the same search.
 
 FILES
